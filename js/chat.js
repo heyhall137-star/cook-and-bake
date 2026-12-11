@@ -151,6 +151,10 @@ document.addEventListener("click", (event) => {
   openPanel(askCourseButton?.dataset.askCourse || "", opener);
 });
 
+document.addEventListener("course-assistant:ask", (event) => {
+  openPanel(String(event.detail || ""), launcher);
+});
+
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !panel.hidden) closePanel();
 });

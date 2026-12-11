@@ -9,8 +9,10 @@ const REQUIRED_COLUMNS = [
   "summary", "learn", "allergens", "bring", "intakes", "class_size",
 ];
 const SEARCH_STOP_WORDS = new Set([
-  "a", "an", "and", "are", "class", "classes", "do", "for", "from", "i", "im",
-  "just", "me", "my", "of", "our", "show", "some", "the", "to", "want", "we", "with",
+  "a", "an", "and", "are", "about", "can", "class", "classes", "do", "does",
+  "for", "from", "how", "i", "im", "is", "it", "just", "me", "much", "my",
+  "of", "our", "please", "show", "some", "the", "to", "want", "we", "what",
+  "when", "where", "which", "with", "you", "your",
 ]);
 
 const grid = document.querySelector("#course-grid");
@@ -606,6 +608,13 @@ for (const button of filterButtons) {
 }
 
 searchInput.addEventListener("input", renderCourses);
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key !== "Enter") return;
+  const query = searchInput.value.trim();
+  if (!/^(?:how|what|where|when|can|do|does|is|are|which|who|why)\b/i.test(query)) return;
+  event.preventDefault();
+  document.dispatchEvent(new CustomEvent("course-assistant:ask", { detail: query }));
+});
 
 assistantForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -630,4 +639,3 @@ grid.addEventListener("click", (event) => {
   assistantInput.value = button.dataset.askCourse;
   submitCourseFinder(assistantInput.value);
 });
-
