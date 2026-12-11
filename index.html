@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF7F1">
+  <meta name="description" content="Hands-on cooking and baking classes in Singapore. Learn practical skills in small classes at Orchard Road and Bukit Timah.">
+  <title>Cook &amp; Bake Academy — Make good things by hand</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Cook and Bake Academy home">
+      <span class="wordmark-mark" aria-hidden="true">C<span>&amp;</span>B</span>
+      <span class="wordmark-name">Cook &amp; Bake<small>ACADEMY · SINGAPORE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#courses">Classes</a>
+      <a href="#campuses">Our kitchens</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <a class="header-link" href="#courses">Find a class <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✳</span> Good food starts with good hands</p>
+        <h1 id="hero-title">Make good things<br><em>by hand.</em></h1>
+        <p class="hero-pitch">Hands-on cooking and baking classes in Singapore, from first loaf to favourite family meal.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#courses">Browse courses <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#assistant"><span class="button-icon" aria-hidden="true">✳</span> Ask our course assistant</a>
+        </div>
+        <div class="hero-note"><span class="note-rule" aria-hidden="true"></span><span>Small classes. Useful skills. Something lovely to take home.</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="A collage of sourdough bread, rye loaves and fresh pasta">
+        <div class="hero-photo hero-photo-tall" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-photo hero-photo-top" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-photo hero-photo-bottom" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="" fetchpriority="high">
+        </div>
+        <span class="hero-stamp" aria-hidden="true"><span>LEARN</span><b>by<br>doing</b><span>· SINGAPORE ·</span></span>
+        <span class="art-caption" aria-hidden="true">Flour on the table, joy in the making.</span>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Academy highlights">
+      <p><span class="strip-icon" aria-hidden="true">✳</span> Practical, chef-led learning</p>
+      <p><span class="strip-icon" aria-hidden="true">✳</span> Two welcoming kitchens</p>
+      <p><span class="strip-icon" aria-hidden="true">✳</span> Take your new skill home</p>
+    </section>
+
+    <section class="courses-section section-wrap" id="courses" aria-labelledby="courses-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Find your next good thing</p>
+          <h2 id="courses-title">Classes made for<br><em>curious hands.</em></h2>
+        </div>
+        <p class="section-aside">Learn a new skill, sharpen an old one, and enjoy every step along the way.</p>
+      </div>
+
+      <div class="course-controls">
+        <div class="filter-chips" role="group" aria-label="Filter courses by category">
+          <button class="filter-chip is-active" type="button" data-filter="All" aria-pressed="true">All <span data-filter-count="All">20</span></button>
+          <button class="filter-chip" type="button" data-filter="Bakery" aria-pressed="false">Bakery <span data-filter-count="Bakery">10</span></button>
+          <button class="filter-chip" type="button" data-filter="Cooking" aria-pressed="false">Cooking <span data-filter-count="Cooking">10</span></button>
+        </div>
+        <label class="search-field">
+          <span class="sr-only">Search courses</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="course-search" type="search" placeholder="Search a dish, skill or cuisine" autocomplete="off">
+          <kbd aria-hidden="true">⌕</kbd>
+        </label>
+      </div>
+
+      <p class="results-line" id="course-results" aria-live="polite">Loading classes…</p>
+      <div class="course-grid" id="course-grid" aria-busy="true"></div>
+      <div class="catalogue-message" id="catalogue-message" role="status" hidden></div>
+    </section>
+
+    <section class="assistant-section" id="assistant" aria-labelledby="assistant-title">
+      <div class="assistant-wrap">
+        <div class="assistant-copy">
+          <p class="eyebrow"><span aria-hidden="true">✳</span> A little help choosing</p>
+          <h2 id="assistant-title">What would you<br><em>love to learn?</em></h2>
+          <p>Tell us what sounds good. We’ll find classes in our catalogue that match.</p>
+          <div class="suggested-queries" aria-label="Try one of these ideas">
+            <button type="button" data-query="bread">I want to bake bread</button>
+            <button type="button" data-query="beginner">I’m just starting out</button>
+            <button type="button" data-query="pasta">Show me pasta</button>
+          </div>
+        </div>
+        <form class="assistant-form" id="assistant-form">
+          <label for="assistant-query">Describe a dish or skill</label>
+          <div class="assistant-input-row">
+            <input id="assistant-query" name="query" type="search" placeholder="e.g. fresh pasta, cake decorating…" autocomplete="off">
+            <button class="button button-primary" type="submit">Find a class <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="assistant-help" id="assistant-status" aria-live="polite">We’ll search class names, descriptions and skills from our catalogue.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="campuses-section section-wrap" id="campuses" aria-labelledby="campuses-title">
+      <div class="section-heading campus-heading">
+        <div>
+          <p class="eyebrow">Come on in</p>
+          <h2 id="campuses-title">Two kitchens.<br><em>One happy place.</em></h2>
+        </div>
+        <p class="section-aside">Pick the kitchen that works for you. Each class listing shows its campus and schedule.</p>
+      </div>
+      <div class="campus-grid" id="campus-grid" aria-live="polite">
+        <p class="campus-loading">Finding our kitchens…</p>
+      </div>
+    </section>
+
+    <section class="faq-section section-wrap" id="faq" aria-labelledby="faq-title">
+      <div class="faq-mark" aria-hidden="true">?</div>
+      <div>
+        <p class="eyebrow">A note for later</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p class="faq-empty">Answers to common questions will appear here soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="#top" aria-label="Cook and Bake Academy, back to top">
+      <span class="wordmark-mark" aria-hidden="true">C<span>&amp;</span>B</span>
+      <span class="wordmark-name">Cook &amp; Bake<small>ACADEMY · SINGAPORE</small></span>
+    </a>
+    <p>Good things take practice. Let’s get started.</p>
+    <a href="#top" class="back-top">Back to top ↑</a>
+  </footer>
+  <dialog class="signup-dialog" id="signup-dialog" aria-labelledby="signup-title">
+    <form class="signup-form" id="signup-form" novalidate>
+      <div class="signup-header">
+        <div>
+          <p class="eyebrow">Save your place</p>
+          <h2 id="signup-title">Sign up for a class</h2>
+        </div>
+        <button class="signup-close" type="button" data-close-signup aria-label="Close sign-up form">×</button>
+      </div>
+      <p class="signup-intro">Tell us a little about yourself and choose an intake.</p>
+      <dl class="signup-course" id="signup-course-summary" aria-label="Selected course"></dl>
+      <div class="signup-field">
+        <label for="signup-intake">Intake <span aria-hidden="true">*</span></label>
+        <select id="signup-intake" name="intake" required aria-describedby="error-signup-intake"></select>
+        <small class="field-error" id="error-signup-intake" data-error-for="signup-intake" aria-live="polite"></small>
+      </div>
+      <div class="signup-field">
+        <label for="signup-name">Full name <span aria-hidden="true">*</span></label>
+        <input id="signup-name" name="full_name" autocomplete="name">
+        <small class="field-error" id="error-signup-name" data-error-for="signup-name" aria-live="polite"></small>
+      </div>
+      <div class="signup-field">
+        <label for="signup-email">Email <span aria-hidden="true">*</span></label>
+        <input id="signup-email" name="email" type="email" autocomplete="email">
+        <small class="field-error" id="error-signup-email" data-error-for="signup-email" aria-live="polite"></small>
+      </div>
+      <div class="signup-field">
+        <label for="signup-mobile">Singapore mobile <span aria-hidden="true">*</span></label>
+        <input id="signup-mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="+65 9123 4567">
+        <small class="field-error" id="error-signup-mobile" data-error-for="signup-mobile" aria-live="polite"></small>
+      </div>
+      <div class="signup-field">
+        <label for="signup-experience">Experience</label>
+        <select id="signup-experience" name="experience"><option>None</option><option>Some</option><option>Confident</option></select>
+      </div>
+      <div class="signup-field">
+        <label for="signup-allergies">Allergies</label>
+        <textarea id="signup-allergies" name="allergies" rows="2"></textarea>
+        <p class="allergy-warning" id="signup-allergy-warning" role="status" hidden>Please note: this course lists nuts among its allergens. We’ll follow up about your allergy.</p>
+      </div>
+      <div class="signup-consents">
+        <label class="consent-option" for="signup-consent">
+          <input id="signup-consent" name="consent" type="checkbox">
+          <span>I agree to be contacted about this sign-up. <strong>Required</strong></span>
+        </label>
+        <small class="field-error" id="error-signup-consent" data-error-for="signup-consent" aria-live="polite"></small>
+        <label class="consent-option" for="signup-newsletter">
+          <input id="signup-newsletter" name="marketing_opt_in" type="checkbox">
+          <span>Send me occasional news and class updates (optional).</span>
+        </label>
+      </div>
+      <div class="signup-error-summary" id="signup-error-summary" role="alert" hidden></div>
+      <div class="signup-success" id="signup-success" role="status" tabindex="-1" hidden></div>
+      <div class="signup-actions">
+        <button class="button button-outline" type="button" data-close-signup>Cancel</button>
+        <button class="button button-primary" type="submit">Complete sign-up</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
+

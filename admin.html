@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sign-up Admin — Cook &amp; Bake Academy</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <a class="skip-link" href="#admin-main">Skip to sign-ups</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Cook and Bake Academy home">
+      <span class="wordmark-mark" aria-hidden="true">C<span>&amp;</span>B</span>
+      <span class="wordmark-name">Cook &amp; Bake<small>ACADEMY · SINGAPORE</small></span>
+    </a>
+    <a class="header-link" href="index.html">Back to website</a>
+  </header>
+  <main class="admin-main" id="admin-main">
+    <p class="eyebrow">Local sign-up records</p>
+    <h1>Course sign-ups</h1>
+    <p class="admin-note">These records are stored only in this browser on this device.</p>
+    <div class="admin-actions">
+      <p id="admin-count" aria-live="polite">Loading sign-ups…</p>
+      <button class="button button-primary" id="export-signups" type="button" disabled>Export CSV</button>
+    </div>
+    <div class="admin-message" id="admin-message" role="status" hidden></div>
+    <div class="admin-table-wrap">
+      <table class="admin-table">
+        <caption class="sr-only">Saved course sign-ups</caption>
+        <thead><tr id="signup-headers"></tr></thead>
+        <tbody id="signup-rows"></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
+
