@@ -8,6 +8,7 @@
   <title>Cook &amp; Bake Academy — Make good things by hand</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/app.js" defer></script>
+  <script type="module" src="js/chat.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -33,7 +34,7 @@
         <p class="hero-pitch">Hands-on cooking and baking classes in Singapore, from first loaf to favourite family meal.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#courses">Browse courses <span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="#assistant"><span class="button-icon" aria-hidden="true">✳</span> Ask our course assistant</a>
+          <a class="button button-outline" href="#assistant" data-open-chat><span class="button-icon" aria-hidden="true">✳</span> Ask our course assistant</a>
         </div>
         <div class="hero-note"><span class="note-rule" aria-hidden="true"></span><span>Small classes. Useful skills. Something lovely to take home.</span></div>
       </div>
@@ -140,6 +141,29 @@
     <p>Good things take practice. Let’s get started.</p>
     <a href="#top" class="back-top">Back to top ↑</a>
   </footer>
+  <div class="course-chat-widget">
+    <button class="course-chat-launcher" id="course-chat-launcher" type="button" aria-controls="course-chat" aria-expanded="false">
+      Ask a question
+    </button>
+    <aside class="course-chat-panel" id="course-chat" aria-labelledby="course-chat-title" hidden>
+      <header class="course-chat-header">
+        <div>
+          <p class="eyebrow">Cook &amp; Bake Academy</p>
+          <h2 id="course-chat-title">Course assistant</h2>
+        </div>
+        <button class="course-chat-close" id="course-chat-close" type="button" aria-label="Close course assistant">×</button>
+      </header>
+      <div class="course-chat-messages" id="course-chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <p class="course-chat-welcome">Ask about courses, schedules, fees, campuses or policies.</p>
+      </div>
+      <form class="course-chat-form" id="course-chat-form">
+        <label class="sr-only" for="course-chat-input">Your question</label>
+        <input id="course-chat-input" name="question" type="search" placeholder="Ask a question…" autocomplete="off" required>
+        <button class="button button-primary" type="submit">Send</button>
+      </form>
+      <p class="course-chat-status" id="course-chat-status" aria-live="polite"></p>
+    </aside>
+  </div>
   <dialog class="signup-dialog" id="signup-dialog" aria-labelledby="signup-title">
     <form class="signup-form" id="signup-form" novalidate>
       <div class="signup-header">
@@ -201,4 +225,3 @@
   </dialog>
 </body>
 </html>
-

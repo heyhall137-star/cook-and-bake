@@ -1,6 +1,6 @@
 .env*
+node_modules/
 signups-*.csv
 cook-and-bake-signups.csv
 work/
 !signups-format.csv
-

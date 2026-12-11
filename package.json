@@ -1,0 +1,13 @@
+{
+  "name": "cook-and-bake",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:kb": "node scripts/build-kb.mjs",
+    "eval": "node eval/run.mjs"
+  },
+  "devDependencies": {
+    "@sqlite.org/sqlite-wasm": "^3.55.0-build1"
+  }
+}
+
